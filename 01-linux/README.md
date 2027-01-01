@@ -28,5 +28,5 @@ Linux is the foundation of DevOps. Most servers, containers, and cloud infrastru
 
 ## Resources
 
-- [Linux Command Cheat Sheet](https://github.com/coderco-learning/dotfiles)
+- [Linux Command Cheat Sheet](https://github.com/codercohq/dotfiles)
 - Man pages: `man <command>`

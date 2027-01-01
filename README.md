@@ -102,7 +102,7 @@ git commit -m "Add notes on Linux file permissions"
 ## Useful Links
 
 - [CoderCo Community](https://www.skool.com/coderco)
-- [CoderCo Dotfiles](https://github.com/coderco-learning/dotfiles)
+- [CoderCo Dotfiles](https://github.com/codercohq/dotfiles)
 
 ## License
 
